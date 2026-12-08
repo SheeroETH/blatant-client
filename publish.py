@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 MC = HERE.parent / "BlackClient/instances/Black Client/.minecraft"
-SYNCED = ["mods/*.jar", "config/blatant.json", "config/splash.properties", "resources/**/*", "CustomSkinLoader/LocalSkin/capes/*"]
+SYNCED = ["mods/*.jar", "config/blatant.json", "config/splash.properties", "resources/**/*", "CustomSkinLoader/LocalSkin/capes/*", "CustomSkinLoader/CustomSkinLoader.json"]
 
 out = HERE / "files"
 shutil.rmtree(out, ignore_errors=True)
