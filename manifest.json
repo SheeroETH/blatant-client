@@ -1,7 +1,7 @@
 {
  "files": {
   "mods/[1.8.9] Lunar Block Overlay-2.1.jar": "8c85d1ba7ec44d3881a521a46a1ea1412e609c0011461507e127964567c5fa4b",
-  "mods/Blatant-1.1.jar": "f058cf5964bc2220bb5701db2582a060f5bdfb7a147138be8b1cc5f7feeaf2aa",
+  "mods/Blatant-1.1.jar": "7dd2fea09585fac2cdd124a27bda786a1507bd2902cf84d1ac503704d36191ea",
   "mods/Chatting-1.8.9-forge-2.0.6.jar": "2385b5194e5b33eb10484bfa080e13bff227e71456ebc2dbabd510c6180d636a",
   "mods/CrashPatch-1.8.9-forge-2.0.2.jar": "6a7ed6226fc56158ffcde40adcf51d3a6f4258c3f32c5e207e683b014e2e5897",
   "mods/CustomSkinLoader_Universal-15.1.jar": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
@@ -19,7 +19,7 @@
   "mods/VanillaHUD-1.8.9-forge-2.2.12.jar": "8cea71632a15197dec65b13a2ccd54463e6d2ab63efb86720de20267c573019f",
   "mods/waveycapes-forge-mc1.8.9-1.2.0.jar": "ff2d6ff18dfc08988d19bbd768746eb3c8557f72f211ac5522056fa6aca0d722",
   "config/blatant.json": "c20aa8a57b6899b3e1dc48d594398fdec7b6f01d1022056e0c745e323b29c981",
-  "config/splash.properties": "7a2cbe21ac7271107c962c1cee097a1625f610c485dd3fb22cb3525da2a9ff24",
+  "config/splash.properties": "afe8897cd5215b548f1a8ae5cb67b054893257cfe45c3452c01c30fe885f5969",
   "resources/assets/minecraft/textures/blackclient/blank.png": "e56d54b889f8dae0b9bacf8e3cb38cbaa134cc92c7176b70c405fc4c10aed5ad",
   "resources/assets/minecraft/textures/blackclient/logo.png": "c07b0d9fbad7a12d54c39b7e29fcf9c9afb05849b37ec7192f4e050ccc6ca347",
   "resources/assets/minecraft/textures/blackclient/spinner.png": "0cbd48cbaea73254cd58f85316cd59e564064e12434edb9a2fdf8c6a16861c0d",
